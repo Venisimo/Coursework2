@@ -1,0 +1,20 @@
+﻿<Manufacturers>
+	<Manufacturer>
+		<Name>Bayer</Name>
+		<Amount>1000</Amount>
+		<Address>Germany, Leverkusen</Address>
+		<Email>info@bayer.com</Email>
+		<TIN>1234567890</TIN>
+		<OGRN>9876543210</OGRN>
+		<Phone>+49-214-30-1</Phone>
+	</Manufacturer>
+	<Manufacturer>
+		<Name>Фармстандарт</Name>
+		<Amount>500</Amount>
+		<Address>Россия, Москва</Address>
+		<Email>info@pharmstd.ru</Email>
+		<TIN>0987654321</TIN>
+		<OGRN>1234509876</OGRN>
+		<Phone>+7-495-123-45-67</Phone>
+	</Manufacturer>
+</Manufacturers>

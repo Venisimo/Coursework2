@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ledok\\source\\repos\\CourseWork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\xml\\manufacturers.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:xml\\manufacturers.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\save\\serializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:save\\serializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\save\\medicinelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:save\\medicinelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\save\\medicinesave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:save\\medicinesave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\xml\\medicines.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:xml\\medicines.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\medicineservice\\minhealthnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:medicineservice\\minhealthnumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\medicineservice\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:medicineservice\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\storagetype\\storagetypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:storagetype\\storagetypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\storagetype\\unittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:storagetype\\unittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\helpers\\enumhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:helpers\\enumhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\storagetype\\istorageunit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:storagetype\\istorageunit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\storagetype\\tube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:storagetype\\tube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\storagetype\\bottle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:storagetype\\bottle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\storagetype\\blister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:storagetype\\blister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\helpers\\xmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:helpers\\xmlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\medicineservice\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:medicineservice\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\medicineservice\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:medicineservice\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\coursework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:coursework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\contactdata\\ogrn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:contactdata\\ogrn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\contactdata\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:contactdata\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|c:\\users\\ledok\\source\\repos\\coursework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65FE641F-371C-4F45-9131-2014F49A386B}|CourseWork.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Medicines.xml",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\XML\\Medicines.xml",
+              "RelativeDocumentMoniker": "XML\\Medicines.xml",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\XML\\Medicines.xml",
+              "RelativeToolTip": "XML\\Medicines.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-26T05:24:06.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MedicineList.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Save\\MedicineList.cs",
+              "RelativeDocumentMoniker": "Save\\MedicineList.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Save\\MedicineList.cs",
+              "RelativeToolTip": "Save\\MedicineList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:22:50.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MainWindow.axaml.cs",
+              "RelativeToolTip": "MainWindow.axaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADgvy0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T19:01:52.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MinHealthNumber.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MedicineService\\MinHealthNumber.cs",
+              "RelativeDocumentMoniker": "MedicineService\\MinHealthNumber.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MedicineService\\MinHealthNumber.cs",
+              "RelativeToolTip": "MedicineService\\MinHealthNumber.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwB0AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T00:16:00.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EnumHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Helpers\\EnumHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\EnumHelper.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Helpers\\EnumHelper.cs",
+              "RelativeToolTip": "Helpers\\EnumHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T21:49:49.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MainWindow.axaml",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MainWindow.axaml",
+              "RelativeToolTip": "MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-21T19:01:49.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Manufacturers.xml",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\XML\\Manufacturers.xml",
+              "RelativeDocumentMoniker": "XML\\Manufacturers.xml",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\XML\\Manufacturers.xml",
+              "RelativeToolTip": "XML\\Manufacturers.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-25T23:57:42.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MedicineSave.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Save\\MedicineSave.cs",
+              "RelativeDocumentMoniker": "Save\\MedicineSave.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Save\\MedicineSave.cs",
+              "RelativeToolTip": "Save\\MedicineSave.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T04:52:45.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Serializer.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Save\\Serializer.cs",
+              "RelativeDocumentMoniker": "Save\\Serializer.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Save\\Serializer.cs",
+              "RelativeToolTip": "Save\\Serializer.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T04:43:15.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UnitType.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\UnitType.cs",
+              "RelativeDocumentMoniker": "StorageType\\UnitType.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\UnitType.cs",
+              "RelativeToolTip": "StorageType\\UnitType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T23:05:56.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MedicineService\\Medicine.cs",
+              "RelativeDocumentMoniker": "MedicineService\\Medicine.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MedicineService\\Medicine.cs",
+              "RelativeToolTip": "MedicineService\\Medicine.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAowCYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T04:47:29.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StorageTypes.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\StorageTypes.cs",
+              "RelativeDocumentMoniker": "StorageType\\StorageTypes.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\StorageTypes.cs",
+              "RelativeToolTip": "StorageType\\StorageTypes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T23:32:36.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IStorageUnit.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\IStorageUnit.cs",
+              "RelativeDocumentMoniker": "StorageType\\IStorageUnit.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\IStorageUnit.cs",
+              "RelativeToolTip": "StorageType\\IStorageUnit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T02:31:05.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "XmlHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Helpers\\XmlHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\XmlHelper.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Helpers\\XmlHelper.cs",
+              "RelativeToolTip": "Helpers\\XmlHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T23:56:40.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MedicineService\\Category.cs",
+              "RelativeDocumentMoniker": "MedicineService\\Category.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MedicineService\\Category.cs",
+              "RelativeToolTip": "MedicineService\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T21:40:32.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Bottle.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\Bottle.cs",
+              "RelativeDocumentMoniker": "StorageType\\Bottle.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\Bottle.cs",
+              "RelativeToolTip": "StorageType\\Bottle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T02:30:41.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Tube.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\Tube.cs",
+              "RelativeDocumentMoniker": "StorageType\\Tube.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\Tube.cs",
+              "RelativeToolTip": "StorageType\\Tube.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T02:31:13.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Blister.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\Blister.cs",
+              "RelativeDocumentMoniker": "StorageType\\Blister.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\StorageType\\Blister.cs",
+              "RelativeToolTip": "StorageType\\Blister.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T02:31:20.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Manufacturer.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MedicineService\\Manufacturer.cs",
+              "RelativeDocumentMoniker": "MedicineService\\Manufacturer.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\MedicineService\\Manufacturer.cs",
+              "RelativeToolTip": "MedicineService\\Manufacturer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T00:36:19.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CourseWork",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\CourseWork.csproj",
+              "RelativeDocumentMoniker": "CourseWork.csproj",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\CourseWork.csproj",
+              "RelativeToolTip": "CourseWork.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T00:08:15.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Bank.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\ContactData\\Bank.cs",
+              "RelativeDocumentMoniker": "ContactData\\Bank.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\ContactData\\Bank.cs",
+              "RelativeToolTip": "ContactData\\Bank.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA5wAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T21:16:11.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OGRN.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\ContactData\\OGRN.cs",
+              "RelativeDocumentMoniker": "ContactData\\OGRN.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\ContactData\\OGRN.cs",
+              "RelativeToolTip": "ContactData\\OGRN.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T21:07:42.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\App.axaml.cs",
+              "RelativeDocumentMoniker": "App.axaml.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\App.axaml.cs",
+              "RelativeToolTip": "App.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T10:43:30.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ledok\\source\\repos\\CourseWork\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T11:40:24.436Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 58,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

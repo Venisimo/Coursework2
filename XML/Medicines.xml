@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Medicines xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Medicine>
+    <Name>fdsfd</Name>
+    <ManufactureDate>2025-12-26</ManufactureDate>
+    <ExpirationDate>2027-12-26</ExpirationDate>
+    <MinHealthNumber>АБ-123456-СТ-CC</MinHealthNumber>
+    <Price>22</Price>
+    <Category>Antibiotic</Category>
+    <StorageQuantity>22</StorageQuantity>
+    <StorageUnit>Milligram</StorageUnit>
+    <ManufacturerName>Bayer</ManufacturerName>
+  </Medicine>
+  <Medicine>
+    <Name>asdas</Name>
+    <ManufactureDate>2025-12-26</ManufactureDate>
+    <ExpirationDate>2025-12-26</ExpirationDate>
+    <MinHealthNumber>АБ-123456-СТ-CC</MinHealthNumber>
+    <Price>22</Price>
+    <Category>PainRelief</Category>
+    <StorageQuantity>22</StorageQuantity>
+    <StorageUnit>Milligram</StorageUnit>
+    <ManufacturerName>Bayer</ManufacturerName>
+  </Medicine>
+</Medicines>

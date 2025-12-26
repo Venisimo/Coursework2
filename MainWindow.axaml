@@ -1,0 +1,145 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        x:Class="CourseWork.MainWindow"
+        Title="CourseWork"
+        WindowState="Maximized"
+        MinWidth="800"
+        MinHeight="500">
+
+    <!-- Локальный стиль для всех кнопок окна -->
+    <Window.Styles>
+        <Style Selector="Button.menu-button">
+            <Setter Property="Width" Value="400"/>
+            <Setter Property="Height" Value="60"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="20"/>
+        </Style>
+        <Style Selector="Image">
+            <Setter Property="Width" Value="18"/>
+            <Setter Property="Height" Value="18"/>
+        </Style>
+        <Style Selector="Button.panel-button">
+            <Setter Property="Width" Value="100"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Margin" Value="10,5,10,0"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+        <Style Selector="TextBlock.panel-title">
+            <Setter Property="Padding" Value="10,10,0,0"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <Setter Property="FontSize" Value="28"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+        <Style Selector="ListBox.panel-title">
+            <Setter Property="Padding" Value="10,10,0,0"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <Setter Property="FontSize" Value="28"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+           <Style Selector="TextBox.panel-title">
+            <Setter Property="Margin" Value="0,0,0,10"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="28"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+        </Style>
+
+    </Window.Styles>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="400"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel 
+            Background="#293B56"
+            HorizontalAlignment="Stretch"
+            VerticalAlignment="Stretch">
+            
+            <Label 
+                Foreground="White"
+                Padding="5,20,5,30"
+                HorizontalAlignment="Center"
+                FontSize="28">
+                Аптечный склад
+            </Label>   
+
+            <Button Classes="menu-button" Click="MedicinesButton_Click">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Image Grid.Column="0" Source="avares://CourseWork/Assets/medicine-icon.png" Width="20" Height="20"/>
+                    <TextBlock Grid.Column="1" Text="Лекарства" VerticalAlignment="Center" Margin="5,0,0,0"/>
+                </Grid>
+            </Button>
+
+
+            <Button Classes="menu-button" Click="MedicinesButton_Click">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                    <Image Source="avares://CourseWork/Assets/medicine-icon.png"/>
+                    <TextBlock Text="Лекарства" Margin="5,0,0,0"/>
+                </StackPanel>
+            </Button>
+
+            <Button Classes="menu-button">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                    <Image Source="avares://CourseWork/Assets/income-icon.png" VerticalAlignment="Center"/>
+                    <TextBlock Text="Поступления" Margin="5,0,0,0"/>
+                </StackPanel>
+            </Button>
+
+            <Button Classes="menu-button">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                    <Image Source="avares://CourseWork/Assets/outcomes-icon.png" Width="20" Height="20"/>
+                    <TextBlock Text="Продажи" Margin="5,0,0,0"/>
+                </StackPanel>
+            </Button>
+
+            <Button Classes="menu-button">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                    <Image Source="avares://CourseWork/Assets/income-icon.png"/>
+                    <TextBlock Text="Поступления" Margin="5,0,0,0"/>
+                </StackPanel>
+            </Button>
+
+            <Button Classes="menu-button">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                    <Image Source="avares://CourseWork/Assets/warehouse-icon.png"/>
+                    <TextBlock Text="Остатки на складе" Margin="5,0,0,0"/>
+                </StackPanel>
+            </Button>
+
+            <Button Classes="menu-button">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                    <Image Source="avares://CourseWork/Assets/report-icon.png"/>
+                    <TextBlock Text="Отчеты" Margin="5,0,0,0"/>
+                </StackPanel>
+            </Button>
+
+        </StackPanel>
+
+        <Grid Grid.Column="1" Background="White">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <ContentControl Grid.Row="1"
+                            x:Name="RightContent"
+                            HorizontalAlignment="Stretch"
+                            VerticalAlignment="Stretch"/>
+        </Grid>
+
+
+    </Grid>
+</Window>
